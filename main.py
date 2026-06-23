@@ -11,7 +11,7 @@ async def read_root():
 
 
 @app.get("/items/{item_id}")
-async def read_item(item_id: int, q: Union[str, None] = None):
+async def read_item(item_id: int, q: Union[str, None] = None):git add README.md
     return {"item_id": item_id, "q": q}
 
 
